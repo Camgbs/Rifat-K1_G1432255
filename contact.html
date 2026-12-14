@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-GB">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Discover Cardiff</title>
+  <meta name="description" content="Try the city guide's practice enquiry form and check your details locally." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact | Discover Cardiff" />
+  <meta property="og:description"
+    content="Try the city guide's practice enquiry form and check your details locally." />
+  <meta property="og:image" content="images/castle.webp" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/places.js"></script>
+  <script defer src="js/script.js"></script>
+</head>
+
+<body data-page="contact">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html">Cardiff<span>Field Guide</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="favourites.html">Favourites <span class="total">0</span></a>
+        <a href="about.html">About Cardiff</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1">
+    <div class="intro">
+      <h1>Contact Us</h1>
+      <p>
+        All fields are required. This form checks your enquiry on this device. It does not send or
+        store your message.
+      </p>
+    </div>
+    <form id="enquiry" novalidate>
+      <label for="name">Your name</label><input required id="name" autocomplete="name"
+        aria-describedby="name-error" /><small id="name-error"></small>
+      <label for="email">Email address</label><input required type="email" id="email" autocomplete="email"
+        aria-describedby="email-error" /><small id="email-error"></small> <label for="message">Your
+        Message</label><textarea required id="message" rows="5" aria-describedby="message-error"></textarea><small
+        id="message-error"></small> <button class="primary">Send</button>
+      <p role="status" id="feedback"></p>
+    </form>
+    <p id="notice" role="status"></p>
+  </main>
+  <footer>
+    <div class="wrap">
+      <strong>Cardiff Field Guide</strong><a href="about.html">About the city</a><a href="about.html#credits">Photo
+        credits</a>
+    </div>
+    <p class="footer-bottom">© <span id="footer-year">2026</span> Discover Cardiff CPU4104 – Web Development Built for
+      educational purposes by Rifat Mahmood
+      Khadim.
+    </p>
+  </footer>
+</body>
+
+</html>
